@@ -242,7 +242,8 @@
       "hikcentral-remote-device-integration": {
         "title": "HikGateway integratsiyasi",
         "companyName": "KPI",
-        "summary": "Masofaviy qurilmalar platformasi: NAT va firewall ortidagi Hikvision qurilmalari bulutga ulanadi, mijoz joylarida esa kiruvchi ulanish kerak emas.",
+        "summary": "Masofaviy qurilmalar platformasi: NAT va firewall ortidagi Hikvision qurilmalari bulutga ulanadi.",
+        "outcome": "Mijoz joylarida kiruvchi portlar kerak emas.",
         "points": [
           "Qurilmalar bulutdagi HikGateway'ga doimiy, shifrlangan chiquvchi ISUP ulanishlarini ochadi, shuning uchun mijoz joylariga statik IP va kiruvchi portlar kerak emas.",
           "HikGateway boshqaruv qatlami vazifasini bajaradi: qurilmalarni ro'yxatga olish, sessiya hayot tsikli, holat monitoringi va hodisalar.",

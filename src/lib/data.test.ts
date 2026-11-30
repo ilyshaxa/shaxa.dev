@@ -120,3 +120,22 @@ test('the IELTS result sits on the English line, not in the certificates', () =>
   assert.equal(english?.level, 'upperIntermediate');
   assert.deepEqual(english?.exam, { name: 'IELTS', score: '6.5', year: '2022' });
 });
+
+test('every featured project has a short result line in every locale', () => {
+  const featured = getAllProjects().filter((project) => project.featured);
+  for (const locale of locales) {
+    for (const project of localizeProjects(featured, messages[locale])) assert.ok(project.outcome, `${locale} ${project.slug}`);
+  }
+});
+
+test('the HikGateway technology list names no cloud vendor and nothing twice', () => {
+  const { technologies, highlights } = getAllProjects().find((project) => project.slug === 'hikcentral-remote-device-integration')!;
+  for (const item of technologies) {
+    assert.ok(!/GCP|Google Cloud|Compute Engine/.test(item), item);
+    // "HikGateway ISAPI API" beside "HikGateway" or "ISAPI" would say the same thing twice.
+    const words = item.toLowerCase();
+    const repeated = technologies.find((other) => other !== item && words.includes(other.toLowerCase().replace(/ devices$/, '')));
+    assert.ok(!repeated, `${item} repeats ${repeated}`);
+  }
+  for (const highlight of highlights) assert.ok(technologies.includes(highlight), `${highlight} is a highlight but not listed`);
+});

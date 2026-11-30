@@ -39,7 +39,7 @@ EXPERIENCE:
 - DevOps Engineer at KPI (May 2023 - October 2026)(Full-time, ended):
   - Built a central observability stack (Prometheus, Grafana, Loki, Alertmanager), cutting incident response time by 60%
   - Designed a secure attendance integration for Hikvision face-recognition devices over ISUP 5.0 with outbound TLS, so client sites need no inbound exposure
-  - Wrote a Python Prometheus exporter that exposes business KPIs for real-time monitoring
+  - Deployed a custom Python-based Prometheus exporter that exposes business KPIs for real-time monitoring
   - Automated database schema synchronization across dev, stage and prod with a Python CLI tool
   - Cut monthly AWS costs by 20% (EC2 and S3 optimization, Savings Plans)
   - Prevented production outages by finding Tomcat thread-exhaustion bottlenecks and adding automated recovery
@@ -82,8 +82,8 @@ PROJECTS (ONLY mention technologies explicitly listed for each project - DO NOT 
    - NOT USED: Kubernetes, Docker, Terraform, Ansible, Azure, GCP (these are NOT part of this project)
 
 2. HikGateway integration (KPI, 2025):
-   - Description: A remote-device platform that lets Hikvision devices behind NAT and firewalls connect to the cloud, with no inbound exposure at customer sites. Devices open persistent, encrypted outbound ISUP connections to a cloud-hosted HikGateway, so customer sites need no static IP and no inbound ports. HikGateway is the control plane for device registration, session lifecycle, status monitoring and events. Backend services manage devices, read events and send control commands through HikGateway's ISAPI interfaces over HTTPS, without touching the devices directly.
-   - EXACT Technologies Used: Hikvision Devices, ISUP 5.0 Protocol, ISUP over TCP, TCP/IP, TLS, HTTPS, NAT, Firewall, NTP, DNS, Hikvision Firmware, HikGateway (Device Gateway), HikGateway ISUP Service, HikGateway ISAPI API, REST API, JSON, API Tokens & Authentication, Google Cloud Platform (GCP), Compute Engine, Linux Server
+   - Description: A remote-device platform that lets Hikvision devices behind NAT and firewalls connect to the cloud. No inbound ports needed at customer sites. Devices open persistent, encrypted outbound ISUP connections to a cloud-hosted HikGateway, so customer sites need no static IP and no inbound ports. HikGateway is the control plane for device registration, session lifecycle, status monitoring and events. Backend services manage devices, read events and send control commands through HikGateway's ISAPI interfaces over HTTPS, without touching the devices directly.
+   - EXACT Technologies Used: Hikvision devices, HikGateway, ISUP 5.0, ISAPI, REST API, TLS, TCP/IP, NAT, Firewall, DNS, NTP, Linux
    - NOT USED: AWS, Kubernetes, Docker (these are NOT part of this project)
 
 3. Monitoring stack (KPI, 2023):

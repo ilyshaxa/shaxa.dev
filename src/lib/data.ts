@@ -238,9 +238,7 @@ const projectList: ProjectBase[] = [
   {
     slug: 'hikcentral-remote-device-integration',
     technologies: [
-      'Hikvision Devices', 'ISUP 5.0 Protocol', 'ISUP over TCP', 'TCP/IP', 'TLS', 'HTTPS', 'NAT', 'Firewall', 'NTP', 'DNS',
-      'Hikvision Firmware', 'HikGateway (Device Gateway)', 'HikGateway ISUP Service', 'HikGateway ISAPI API', 'REST API', 'JSON',
-      'API Tokens & Authentication', 'Google Cloud Platform (GCP)', 'Compute Engine', 'Linux Server',
+      'Hikvision devices', 'HikGateway', 'ISUP 5.0', 'ISAPI', 'REST API', 'TLS', 'TCP/IP', 'NAT', 'Firewall', 'DNS', 'NTP', 'Linux',
     ],
     highlights: ['ISUP 5.0', 'HikGateway', 'ISAPI', 'TLS'],
     coverImage: '/projects/hikcentral-remote-device-integration.svg',

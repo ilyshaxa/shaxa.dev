@@ -242,7 +242,8 @@
       "hikcentral-remote-device-integration": {
         "title": "HikGateway integration",
         "companyName": "KPI",
-        "summary": "A remote-device platform that lets Hikvision devices behind NAT and firewalls connect to the cloud, with no inbound exposure at customer sites.",
+        "summary": "A remote-device platform that lets Hikvision devices behind NAT and firewalls connect to the cloud.",
+        "outcome": "No inbound ports needed at customer sites.",
         "points": [
           "Devices open persistent, encrypted outbound ISUP connections to a cloud-hosted HikGateway, so customer sites need no static IP and no inbound ports.",
           "HikGateway is the control plane: it handles device registration, session lifecycle, status monitoring and events.",
