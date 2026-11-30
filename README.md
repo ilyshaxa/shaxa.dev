@@ -9,7 +9,7 @@ A quiet, Apple-style site: one 980px content column, a black-and-white palette w
 | Route | What it shows |
 | --- | --- |
 | `/<locale>` | Hero, selected work, experience, stack, contact |
-| `/<locale>/about` | Intro, experience, stack, education, courses and certificates (grouped by issuer), languages |
+| `/<locale>/about` | Intro, experience, stack, education, courses and certificates (grouped by issuer), languages, contact |
 | `/<locale>/about/<slug>` | One job: what I did, company, dates, type, technologies |
 | `/<locale>/projects` | All projects |
 | `/<locale>/projects/<slug>` | One project: media viewer (zoom, pan, fullscreen), what I built, spec sheet |

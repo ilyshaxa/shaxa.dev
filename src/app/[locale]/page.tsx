@@ -7,6 +7,7 @@ import { motion } from 'framer-motion';
 import { useLocale, useMessages, useTranslations } from 'next-intl';
 import { ChevronDown, ChevronRight, Download, MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ContactCta } from '@/components/contact-cta';
 import { CvMenu } from '@/components/cv-menu';
 import { ExperienceList } from '@/components/experience-list';
 import { ProjectRow } from '@/components/project-row';
@@ -114,22 +115,7 @@ export default function Home() {
         <StackList stack={profile.stack} />
       </section>
 
-      <section className="page-container">
-        <h2 className="text-title-1 text-balance">{t('contact.title')}</h2>
-        <p className="mt-4 max-w-[34rem] text-body-lg text-muted-foreground text-pretty">
-          {t.rich('contact.body', {
-            address: profile.email,
-            mail: (chunks) => (
-              <a href={`mailto:${profile.email}`} className="text-primary underline underline-offset-4">
-                {chunks}
-              </a>
-            ),
-          })}
-        </p>
-        <Button asChild size="lg" className="mt-8">
-          <Link href={`/${locale}/contact`}>{t('contact.cta')}</Link>
-        </Button>
-      </section>
+      <ContactCta />
     </div>
   );
 }

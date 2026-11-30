@@ -5,6 +5,7 @@ import { ChevronDown, Download, GraduationCap } from 'lucide-react';
 import { useMessages, useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/button';
 import { CertificationList } from '@/components/certification-list';
+import { ContactCta } from '@/components/contact-cta';
 import { CvMenu } from '@/components/cv-menu';
 import { ExperienceList } from '@/components/experience-list';
 import { GroupedList, GroupedListItem } from '@/components/grouped-list';
@@ -109,6 +110,8 @@ export default function AboutPage() {
           ))}
         </GroupedList>
       </section>
+
+      <ContactCta />
     </div>
   );
 }
