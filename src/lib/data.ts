@@ -156,7 +156,7 @@ const profileData: Profile = {
       slug: 'datasite-technology-frontend-developer',
       company: 'DataSite Technology',
       website: 'https://dst.uz/',
-      logo: '/images/companies/datasite-logo.png',
+      logo: '/images/companies/datasite-logo-v2.png',
       employmentType: 'Internship',
       startDate: '2022-09-01',
       endDate: '2023-05-01',
