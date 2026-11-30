@@ -35,7 +35,6 @@ export function StructuredData() {
       "url": localeUrl,
       "image": `${primaryDomain}/images/profile-2026-v2.jpg`,
       "email": profile.email,
-      "telephone": profile.phone,
       "address": {
         "@type": "PostalAddress",
         "addressLocality": profile.location,
@@ -98,8 +97,7 @@ export function StructuredData() {
       "provider": {
         "@type": "Person",
         "name": profile.name,
-        "email": profile.email,
-        "telephone": profile.phone
+        "email": profile.email
       },
       "areaServed": {
         "@type": "Country",

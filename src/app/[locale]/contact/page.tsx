@@ -3,13 +3,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
-import { CheckCircle2, CircleAlert, Loader2, Mail, MapPin, Phone, type LucideIcon } from 'lucide-react';
+import { CheckCircle2, CircleAlert, Loader2, Mail, MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { GroupedList, GroupedListItem } from '@/components/grouped-list';
+import { TelegramIcon } from '@/components/icons/telegram-icon';
 import { SectionHeader } from '@/components/section-header';
 import { getProfile } from '@/lib/data';
 import { spring } from '@/lib/motion';
@@ -20,10 +21,10 @@ const emptyForm = { name: '', email: '', subject: '', message: '' };
 
 type Status = { kind: 'idle' } | { kind: 'submitting' } | { kind: 'sent' } | { kind: 'error' };
 
-function RowIcon({ icon: Icon }: { icon: LucideIcon }) {
+function RowIcon({ icon: Icon }: { icon: React.ComponentType<{ className?: string }> }) {
   return (
     <span className="flex size-10 items-center justify-center rounded-[10px] bg-background text-muted-foreground">
-      <Icon className="size-5" aria-hidden />
+      <Icon className="size-5" />
     </span>
   );
 }
@@ -235,10 +236,10 @@ export default function ContactPage() {
             href={`mailto:${profile.email}`}
           />
           <GroupedListItem
-            leading={<RowIcon icon={Phone} />}
-            title={<span className="block text-balance">{profile.phone}</span>}
-            subtitle={t('info.phone')}
-            href={`tel:${profile.phone.replace(/\s/g, '')}`}
+            leading={<RowIcon icon={TelegramIcon} />}
+            title={`@${profile.telegram.split('/').pop()}`}
+            subtitle="Telegram"
+            href={profile.telegram}
           />
           <GroupedListItem leading={<RowIcon icon={MapPin} />} title={tProfile('location')} subtitle={t('info.location')} />
         </GroupedList>

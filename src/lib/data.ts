@@ -64,7 +64,9 @@ export interface Profile {
   title: string;
   location: string;
   email: string;
+  /** Printed on the CVs only; the website offers Telegram instead. */
   phone: string;
+  telegram: string;
   website: string;
   github: string;
   linkedin: string;
@@ -111,6 +113,7 @@ const profileData: Profile = {
   location: 'Tashkent, Uzbekistan',
   email: 'ilyshaxa@gmail.com',
   phone: '+998 93 766 50 10',
+  telegram: 'https://t.me/shaxadev',
   website: 'https://shaxa.dev',
   github: 'https://github.com/ilyshaxa',
   linkedin: 'https://linkedin.com/in/shaxriyor',
