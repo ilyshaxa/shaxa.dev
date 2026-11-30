@@ -77,7 +77,7 @@
     "languages": {
       "level": {
         "native": "Ona tili",
-        "advanced": "Ilg'or (C1)",
+        "upperIntermediate": "O'rtadan yuqori (B2)",
         "basic": "Boshlang'ich (A1)"
       }
     },
@@ -267,7 +267,7 @@
         "points": [
           "Prometheus, Grafana, Loki va Alertmanager asosida markazlashtirilgan observability stekini qurdim, bu hodisalarga javob berish vaqtini 60% ga qisqartirdi.",
           "Hikvision yuzni tanish qurilmalari uchun ISUP 5.0 va chiquvchi TLS asosida xavfsiz davomat integratsiyasini loyihaladim: mijoz joylarida kiruvchi ulanish kerak emas, boshqa tizimlar esa API orqali ulanadi.",
-          "Biznes KPI'larini real vaqtda monitoring qilish uchun Python'da Prometheus eksporteri yozdim.",
+          "Biznes KPI'larini real vaqtda monitoring qilish uchun Python'dagi maxsus Prometheus eksporterini joriy etdim.",
           "Dev, stage va prod muhitlari o'rtasida ma'lumotlar bazasi sxemalarini sinxronlashni Python CLI vositasi bilan avtomatlashtirdim, bu qo'lda yo'l qo'yiladigan xatolarni kamaytirdi.",
           "EC2 va S3 foydalanishini optimallashtirib, Savings Plans'ga o'tib, AWS oylik xarajatlarini 20% ga kamaytirdim.",
           "Tomcat'da oqimlar tugashi bilan bog'liq to'siqlarni topib, avtomatik tiklashni qo'shib, production uzilishlarining oldini oldim.",

@@ -58,8 +58,12 @@ test('the CERTIFICATIONS block is exactly the certificates on the site', () => {
       `- ${title}${result ? ` ${result}` : ''} (${issuer}, ${issuedLabel(issued)}${expires ? `, expired ${issuedLabel(expires)}` : ''})`
   );
   assert.deepEqual(listed, expected);
-  const elsewhere = lines.filter((line) => !block.includes(line.trim())).join('\n');
-  assert.ok(!/certified|certificate|IELTS|British Council/i.test(elsewhere), 'prompt names a certificate outside the CERTIFICATIONS block');
+  const elsewhere = lines.filter((line) => !block.includes(line.trim()));
+  assert.ok(!/certified|certificate/i.test(elsewhere.join('\n')), 'prompt names a certificate outside the CERTIFICATIONS block');
+  // The exam result belongs to the language it measures.
+  const languageLines = blockAfter(/^LANGUAGES\b/);
+  const outside = elsewhere.filter((line) => !languageLines.includes(line.trim())).join('\n');
+  assert.ok(!/IELTS|British Council/i.test(outside), 'prompt names IELTS outside the LANGUAGES block');
 });
 
 test('the SKILLS block is exactly the stack on the site', () => {
@@ -91,9 +95,11 @@ test('every percentage and dollar figure in the prompt is on the site', () => {
 });
 
 test('languages and their levels match the site', () => {
-  for (const { name, level } of getProfile().languages) {
+  for (const { name, level, exam } of getProfile().languages) {
     const label = messages.about.languages.level[level];
-    assert.ok(lines.some((line) => line.trim() === `- ${name}: ${label}`), `prompt is missing "${name}: ${label}"`);
+    const expected = `- ${name}: ${label}${exam ? `, ${exam.name} Band ${exam.score}` : ''}`;
+    const matches = (line: string) => (exam ? line.startsWith(`${expected} (`) : line === expected);
+    assert.ok(lines.some((line) => matches(line.trim())), `prompt is missing "${expected}"`);
   }
 });
 

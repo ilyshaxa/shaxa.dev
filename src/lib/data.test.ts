@@ -112,3 +112,11 @@ test('certifications have unique slugs, a way to verify each, and issue and expi
     assert.ok(issued <= today.slice(0, issued.length), `${slug} is issued in the future`);
   }
 });
+
+test('the IELTS result sits on the English line, not in the certificates', () => {
+  const { certifications, languages } = getProfile();
+  assert.ok(!certifications.some((certification) => certification.title === 'IELTS'), 'IELTS is still listed as a certificate');
+  const english = languages.find((language) => language.name === 'English');
+  assert.equal(english?.level, 'upperIntermediate');
+  assert.deepEqual(english?.exam, { name: 'IELTS', score: '6.5', year: '2022' });
+});

@@ -77,7 +77,7 @@
     "languages": {
       "level": {
         "native": "Native",
-        "advanced": "Advanced (C1)",
+        "upperIntermediate": "Upper-intermediate (B2)",
         "basic": "Basic (A1)"
       }
     },
@@ -267,7 +267,7 @@
         "points": [
           "Built a central observability stack with Prometheus, Grafana, Loki and Alertmanager, cutting incident response time by 60%.",
           "Designed a secure attendance integration for Hikvision face-recognition devices over ISUP 5.0 with outbound TLS, so client sites need no inbound exposure and other systems integrate through an API.",
-          "Wrote a Python Prometheus exporter that exposes business KPIs for real-time monitoring.",
+          "Deployed a custom Python-based Prometheus exporter that exposes business KPIs for real-time monitoring.",
           "Automated database schema synchronization across dev, stage and prod with a Python CLI tool, reducing manual errors.",
           "Cut monthly AWS costs by 20% by optimizing EC2 and S3 usage and adopting Savings Plans.",
           "Prevented production outages by finding Tomcat thread-exhaustion bottlenecks and adding automated recovery.",
