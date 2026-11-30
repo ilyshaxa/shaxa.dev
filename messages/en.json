@@ -63,9 +63,10 @@
       "internship": "Internship"
     },
     "intro": {
-      "p1": "I'm a DevOps engineer based in Tashkent. I build and run cloud infrastructure on AWS and GCP, automate delivery with Jenkins and Docker, and set up the monitoring that tells a team when something is wrong.",
-      "p2": "I started in frontend development as an intern at DataSite Technology, then moved into DevOps at KPI in 2023. I'm also studying economics at Tashkent State University of Economics.",
-      "p3": "Outside work I use Linux, go to the gym and play Clash Royale."
+      "p1": "I'm a DevOps engineer in Tashkent with over three years of experience running production infrastructure on AWS and GCP. At PraaktisGo I cut deployment time by 50% and reached 99.9% uptime; at KPI I cut monthly AWS costs by 20%.",
+      "p2": "I'm looking for my next role and I'm open to on-site, hybrid and remote work. Right now I'm learning Kubernetes and infrastructure as code.",
+      "p3": "I started in frontend development as an intern at DataSite Technology, then moved into DevOps at KPI in 2023. I'm also studying economics at Tashkent State University of Economics.",
+      "p4": "In my free time I go to the gym and play Clash Royale."
     },
     "headings": {
       "experience": "Experience",

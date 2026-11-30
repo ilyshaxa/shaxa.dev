@@ -31,6 +31,7 @@ export default function AboutPage() {
           <p>{t('intro.p1')}</p>
           <p>{t('intro.p2')}</p>
           <p>{t('intro.p3')}</p>
+          <p>{t('intro.p4')}</p>
         </div>
         <CvMenu align="start">
           <Button size="lg" variant="secondary" className="mt-8">

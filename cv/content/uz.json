@@ -24,7 +24,7 @@
     "github": "github.com/ilyshaxa",
     "site": "shaxa.dev"
   },
-  "summary": "AWS va GCP'da production infratuzilmasini boshqarish bo'yicha uch yildan ortiq tajribaga ega DevOps / Cloud muhandisi. CI/CD, observability va Linux muhitlarini quraman. Natijalar: 99.9% uptime, deploy vaqti 50% qisqa va AWS xarajatlari 20% kam. Toshkentda yashayman; ofis, gibrid va masofaviy ishga ochiqman.",
+  "summary": "AWS va GCP'da production infratuzilmasini boshqarish bo'yicha uch yildan ortiq tajribaga ega DevOps / Cloud muhandisi. CI/CD, observability va Linux muhitlarini quraman. Natijalar: 99.9% uptime, deploy vaqti 50% qisqa va AWS xarajatlari 20% kam. Toshkentda yashayman; ofis, gibrid va masofaviy ishga ochiqman. Hozir Kubernetes va Infrastructure as Code'ni o'rganyapman.",
   "experience": [
     {
       "role": "DevOps Engineer",

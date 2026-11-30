@@ -161,3 +161,12 @@ test('the CV English line carries the same level and IELTS result as the site', 
     assert.ok(cv[l].languages[1].includes(`(B2, ${name} ${score}, ${year})`), `${l}: ${cv[l].languages[1]}`);
   }
 });
+
+test('what is being learned is said on both the CV and the site, and listed as a skill on neither', () => {
+  for (const l of locales) {
+    const intro = Object.values(JSON.parse(site[l]).about.intro).join(' ');
+    assert.ok(intro.includes('Kubernetes'), `${l} intro`);
+    assert.ok(cv[l].summary.includes('Kubernetes'), `${l} CV summary`);
+    assert.ok(!cv[l].skills.some((row) => row.items.includes('Kubernetes')), `${l} lists Kubernetes as a skill`);
+  }
+});

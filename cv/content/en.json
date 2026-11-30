@@ -24,7 +24,7 @@
     "github": "github.com/ilyshaxa",
     "site": "shaxa.dev"
   },
-  "summary": "DevOps / Cloud Engineer with over three years of experience running production infrastructure on AWS and GCP. I build CI/CD pipelines, observability stacks and Linux environments. Results include 99.9% uptime, 50% shorter deployment times and 20% lower AWS costs. Based in Tashkent; open to on-site, hybrid and remote roles.",
+  "summary": "DevOps / Cloud Engineer with over three years of experience running production infrastructure on AWS and GCP. I build CI/CD pipelines, observability stacks and Linux environments. Results include 99.9% uptime, 50% shorter deployment times and 20% lower AWS costs. Based in Tashkent; open to on-site, hybrid and remote roles. Currently learning Kubernetes and infrastructure as code.",
   "experience": [
     {
       "role": "DevOps Engineer",

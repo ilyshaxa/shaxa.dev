@@ -81,7 +81,8 @@ test('each project lists exactly the technologies shown on its page', () => {
 });
 
 test('no skill the site dropped appears outside the NOT USED lines and the do-not-hallucinate rules', () => {
-  const claims = lines.filter((line) => !/NOT USED/.test(line) && !/^1[34]\. /.test(line)).join('\n');
+  // The one CURRENTLY LEARNING line may name a tool that has not been used at work.
+  const claims = lines.filter((line) => !/NOT USED|^CURRENTLY LEARNING/.test(line) && !/^1[34]\. /.test(line)).join('\n');
   for (const skill of CUT_SKILLS) {
     const pattern = new RegExp(`(^|[^\\w])${skill.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\w])`);
     assert.ok(!pattern.test(claims), `${skill} appears in the prompt as a claim`);
@@ -101,6 +102,14 @@ test('languages and their levels match the site', () => {
     const matches = (line: string) => (exam ? line.startsWith(`${expected} (`) : line === expected);
     assert.ok(lines.some((line) => matches(line.trim())), `prompt is missing "${expected}"`);
   }
+});
+
+test('the prompt says he is looking for a role and keeps learning apart from experience', () => {
+  const learning = lines.filter((line) => line.startsWith('CURRENTLY LEARNING'));
+  assert.equal(learning.length, 1);
+  assert.ok(/not used at work/i.test(learning[0]) && learning[0].includes('Kubernetes'), learning[0]);
+  assert.ok(/looking for his next role/i.test(SYSTEM_PROMPT), 'prompt does not say he is looking');
+  assert.ok(!/Do not guess what Shaxriyor is doing now/.test(SYSTEM_PROMPT), 'the old rule is still there');
 });
 
 test('the prompt carries none of the stale claims', () => {

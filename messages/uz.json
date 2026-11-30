@@ -63,9 +63,10 @@
       "internship": "Amaliyot"
     },
     "intro": {
-      "p1": "Men Toshkentda ishlaydigan DevOps muhandisiman. AWS va GCP'da bulut infratuzilmasini quraman va ishlatib turaman, Jenkins va Docker yordamida yetkazib berishni avtomatlashtiraman hamda biror narsa noto'g'ri ketganda jamoaga xabar beradigan monitoringni sozlayman.",
-      "p2": "Men frontend dasturlashdan boshladim: DataSite Technology'da stajyor bo'ldim, 2023-yilda esa KPI'da DevOps'ga o'tdim. Shuningdek, Toshkent davlat iqtisodiyot universitetida iqtisodiyot yo'nalishida o'qiyman.",
-      "p3": "Ishdan tashqari Linux'dan foydalanaman, sport zaliga qatnayman va Clash Royale o'ynayman."
+      "p1": "Men Toshkentlik DevOps muhandisiman, AWS va GCP'da production infratuzilmasini boshqarishda uch yildan ortiq tajribaga egaman. PraaktisGo'da deploy vaqtini 50% ga qisqartirdim va 99,9% uptime'ga erishdim, KPI'da esa oylik AWS xarajatlarini 20% ga kamaytirdim.",
+      "p2": "Hozir yangi ish qidiryapman, ofis, gibrid va masofaviy formatlarga ochiqman. Shu bilan birga Kubernetes va infratuzilmani kod sifatida boshqarishni (Infrastructure as Code) o'rganyapman.",
+      "p3": "Men frontend dasturlashdan boshladim: DataSite Technology'da stajyor bo'ldim, 2023-yilda esa KPI'da DevOps'ga o'tdim. Shuningdek, Toshkent davlat iqtisodiyot universitetida iqtisodiyot yo'nalishida o'qiyman.",
+      "p4": "Bo'sh vaqtimda sport zaliga qatnayman va Clash Royale o'ynayman."
     },
     "headings": {
       "experience": "Tajriba",
