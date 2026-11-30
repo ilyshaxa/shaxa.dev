@@ -179,3 +179,14 @@ test('no job title repeats the internship that the employment type already says'
     for (const { position } of Object.values(jobs)) assert.ok(!repeated.test(position), `${l} site: ${position}`);
   }
 });
+
+test('the expected graduation sits on its own line under the degree', () => {
+  for (const l of locales) {
+    const { school, degree, dates } = cv[l].education;
+    const html = renderHtml(cv[l]);
+    assert.ok(
+      html.includes(`<p><strong>${school}</strong><br>${degree}<br><span class="dates">${dates}</span></p>`),
+      `${l} education block`
+    );
+  }
+});

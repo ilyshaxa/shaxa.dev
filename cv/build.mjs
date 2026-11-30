@@ -65,7 +65,7 @@ export function renderHtml(c) {
   </section>
   <section class="pair">
     <div><h2>${e(l.education)}</h2>
-      <div class="job-head"><p><strong>${e(c.education.school)}</strong><br>${e(c.education.degree)}</p><span class="dates">${e(c.education.dates)}</span></div>
+      <p><strong>${e(c.education.school)}</strong><br>${e(c.education.degree)}<br><span class="dates">${e(c.education.dates)}</span></p>
     </div>
     <div><h2>${e(l.languages)}</h2><p>${c.languages.map(e).join('<br>')}</p></div>
   </section>`;
