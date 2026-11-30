@@ -3,8 +3,14 @@ import type { Certification } from './data.ts';
 /** The CV links to /about#certifications ("All certificates"). */
 export const CERTIFICATIONS_ANCHOR = '#certifications';
 
+/** Square marks under public/; an issuer without one gets a generic icon. */
+const issuerLogos: Record<string, string> = {
+  KodeKloud: '/images/issuers/kodekloud.png',
+};
+
 export interface CertificationGroup {
   issuer: string;
+  logo?: string;
   items: Certification[];
 }
 
@@ -16,7 +22,7 @@ export function groupByIssuer(certifications: Certification[]): CertificationGro
     if (items) items.push(certification);
     else groups.set(certification.issuer, [certification]);
   }
-  return [...groups].map(([issuer, items]) => ({ issuer, items }));
+  return [...groups].map(([issuer, items]) => ({ issuer, logo: issuerLogos[issuer], items }));
 }
 
 /** The issuers whose groups start open: a lone group, or all of them for a visitor following the certificates link. */

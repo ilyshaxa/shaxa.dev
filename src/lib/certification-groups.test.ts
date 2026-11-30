@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { test } from 'node:test';
 import { CERTIFICATIONS_ANCHOR, groupByIssuer, openIssuers } from './certification-groups.ts';
-import type { Certification } from './data.ts';
+import { getProfile, type Certification } from './data.ts';
 
 const certificate = (slug: string, issuer: string): Certification => ({ slug, title: slug, issuer, issued: '2026-01-01' });
 const mixed = [certificate('a', 'KodeKloud'), certificate('b', 'AWS'), certificate('c', 'KodeKloud')];
@@ -26,4 +27,16 @@ test('two or more issuers start closed', () => {
 test('arriving through the certificates link opens every group', () => {
   assert.equal(CERTIFICATIONS_ANCHOR, '#certifications');
   assert.deepEqual(openIssuers(groupByIssuer(mixed), CERTIFICATIONS_ANCHOR), ['KodeKloud', 'AWS']);
+});
+
+test('a known issuer gets its logo and an unknown one gets none', () => {
+  const [kodekloud, aws] = groupByIssuer(mixed);
+  assert.equal(kodekloud.logo, '/images/issuers/kodekloud.png');
+  assert.equal(aws.logo, undefined);
+});
+
+test('every issuer logo on the page is a file that exists', () => {
+  for (const { issuer, logo } of groupByIssuer(getProfile().certifications)) {
+    if (logo) assert.ok(existsSync(new URL(`../../public${logo}`, import.meta.url)), `${issuer}: ${logo} is missing`);
+  }
 });

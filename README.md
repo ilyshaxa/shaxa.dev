@@ -108,7 +108,7 @@ Facts and copy are separate, and the CV and the site must agree.
 
 ### Adding a certification
 
-Add an entry to `profileData.certifications` in `data.ts` (title and issuer are proper names and stay untranslated; `url`, `expires` and `result` are optional; the page groups entries by `issuer`) and the same line to the `CERTIFICATIONS` block in `src/lib/chat-system-prompt.ts`. `npm test` fails if the two differ.
+Add an entry to `profileData.certifications` in `data.ts` (title and issuer are proper names and stay untranslated; `url`, `expires` and `result` are optional; the page groups entries by `issuer`, and an issuer logo is optional: add a square image under `public/images/issuers/` and list it in `src/lib/certification-groups.ts`) and the same line to the `CERTIFICATIONS` block in `src/lib/chat-system-prompt.ts`. `npm test` fails if the two differ.
 
 ### Tests that guard the content
 
