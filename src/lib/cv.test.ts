@@ -170,3 +170,12 @@ test('what is being learned is said on both the CV and the site, and listed as a
     assert.ok(!cv[l].skills.some((row) => row.items.includes('Kubernetes')), `${l} lists Kubernetes as a skill`);
   }
 });
+
+test('no job title repeats the internship that the employment type already says', () => {
+  const repeated = /\((?:intern|стаж[ёе]р|stajyor)\)/i;
+  for (const l of locales) {
+    for (const { role } of cv[l].experience) assert.ok(!repeated.test(role), `${l} CV: ${role}`);
+    const jobs = JSON.parse(site[l]).data.experiences as Record<string, { position: string }>;
+    for (const { position } of Object.values(jobs)) assert.ok(!repeated.test(position), `${l} site: ${position}`);
+  }
+});

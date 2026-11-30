@@ -54,7 +54,7 @@ EXPERIENCE:
   - Cut operational overhead by 15% through the Google Workspace Business Plan and cloud cost governance
   - Enforced security best practices across AWS and GCP (IAM hardening, network segmentation, controlled access policies)
   - Documented the architecture, deployment workflows and operating standards
-- Frontend Engineer (Intern) at DataSite Technology (Sep 2022 - May 2023)(Internship):
+- Frontend Engineer at DataSite Technology (Sep 2022 - May 2023)(Internship):
   - Built responsive web interfaces with HTML5, CSS3, JavaScript and React
   - Turned Figma designs into production-ready pages
   - Worked with backend and DevOps teams and got early exposure to deployment workflows and version control
