@@ -25,7 +25,9 @@
       "downloadCV": "Download CV",
       "role": "DevOps engineer",
       "lead": "I build cloud infrastructure, CI/CD pipelines and monitoring on AWS and GCP.",
-      "getInTouch": "Get in touch"
+      "getInTouch": "Get in touch",
+      "availability": "Open to roles",
+      "workModes": "on-site, hybrid or remote"
     },
     "experience": {
       "title": "Experience",

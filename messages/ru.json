@@ -25,7 +25,9 @@
       "downloadCV": "Скачать CV",
       "role": "DevOps-инженер",
       "lead": "Строю облачную инфраструктуру, CI/CD-пайплайны и мониторинг на AWS и GCP.",
-      "getInTouch": "Связаться"
+      "getInTouch": "Связаться",
+      "availability": "Открыт к предложениям",
+      "workModes": "офис, гибрид или удалённо"
     },
     "experience": {
       "title": "Опыт",

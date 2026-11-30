@@ -5,7 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { useLocale, useMessages, useTranslations } from 'next-intl';
-import { ChevronDown, ChevronRight, Download, MapPin } from 'lucide-react';
+import { ChevronDown, ChevronRight, Download } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ContactCta } from '@/components/contact-cta';
 import { CvMenu } from '@/components/cv-menu';
@@ -13,6 +13,7 @@ import { ExperienceList } from '@/components/experience-list';
 import { ProjectRow } from '@/components/project-row';
 import { SectionHeader } from '@/components/section-header';
 import { StackList } from '@/components/stack-list';
+import { StatusDot } from '@/components/status-dot';
 import { AVATAR_BLUR_DATA_URL } from '@/lib/avatar';
 import { getAllProjects, getProfile, localizeExperiences, localizeProjects } from '@/lib/data';
 import { spring } from '@/lib/motion';
@@ -67,9 +68,11 @@ export default function Home() {
             <h1 className="text-display text-balance">{profile.name}</h1>
             <p className="mt-3 text-title-2 text-muted-foreground">{t('hero.role')}</p>
             <p className="mt-6 max-w-[34rem] text-body-lg text-muted-foreground text-pretty">{t('hero.lead')}</p>
-            <p className="mt-4 inline-flex items-center gap-1.5 text-caption text-muted-foreground">
-              <MapPin className="size-3.5" aria-hidden />
-              {tProfile('location')}
+            <p className="mt-4">
+              <StatusDot
+                status="Available"
+                label={[t('hero.availability'), tProfile('location'), t('hero.workModes')].join(' · ')}
+              />
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
               <CvMenu align="start">

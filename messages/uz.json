@@ -25,7 +25,9 @@
       "downloadCV": "CV yuklab olish",
       "role": "DevOps muhandisi",
       "lead": "AWS va GCP'da bulut infratuzilmasi, CI/CD pipeline'lari va monitoring tizimlarini quraman.",
-      "getInTouch": "Bog'lanish"
+      "getInTouch": "Bog'lanish",
+      "availability": "Ish takliflariga ochiqman",
+      "workModes": "ofis, gibrid yoki masofaviy"
     },
     "experience": {
       "title": "Tajriba",

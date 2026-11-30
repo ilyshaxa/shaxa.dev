@@ -1,8 +1,9 @@
 import { cn } from '@/lib/utils';
 
-// Keyed by the untranslated status (Project.status); anything else reads as in progress.
+// Keyed by an untranslated status (Project.status, or 'Available' in the hero); anything else reads as in progress.
 const dotColors: Record<string, string> = {
   Completed: 'bg-success',
+  Available: 'bg-success',
   Discontinued: 'bg-muted-foreground',
 };
 
