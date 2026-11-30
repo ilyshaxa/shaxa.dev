@@ -25,7 +25,7 @@ const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf
 const cv = Object.fromEntries(locales.map((l) => [l, JSON.parse(read(`../../cv/content/${l}.json`))])) as Record<Locale, CvContent>;
 const site = Object.fromEntries(locales.map((l) => [l, read(`../../messages/${l}.json`)])) as Record<Locale, string>;
 
-// CUT_SKILLS in data.test.ts minus Git, which the CV lists and the site shows under each job.
+// The same list as CUT_SKILLS in data.test.ts.
 const CUT_SKILLS = [
   'Azure', 'Alibaba Cloud', 'DigitalOcean', 'Kubernetes', 'Podman', 'Containerd', 'Helm', 'Terraform', 'Ansible', 'Pulumi',
   'CloudFormation', 'ARM Templates', 'CDK', 'CircleCI', 'Azure DevOps', 'ArgoCD', 'Elasticsearch', 'DynamoDB', 'YAML', 'JSON',
@@ -85,6 +85,11 @@ test('every number on the CV already appears on the site', () => {
       }
     }
   }
+});
+
+test('the CV skills are exactly the stack on the site', () => {
+  const onSite = Object.values(getProfile().stack).flat().sort();
+  for (const l of locales) assert.deepEqual(cv[l].skills.flatMap((row) => row.items).sort(), onSite, `${l} skills`);
 });
 
 test('no site-only skills and no AWS certification claim', () => {

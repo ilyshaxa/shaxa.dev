@@ -117,7 +117,7 @@ const profileData: Profile = {
   stack: {
     cloud: ['AWS', 'GCP'],
     containers: ['Docker'],
-    cicd: ['Jenkins', 'GitLab CI', 'GitHub Actions'],
+    cicd: ['Git', 'Jenkins', 'GitLab CI', 'GitHub Actions'],
     observability: ['Prometheus', 'Grafana', 'Loki', 'Alertmanager', 'ELK', 'Datadog', 'Sentry'],
     systems: ['Linux', 'Nginx', 'Tomcat', 'Vault', 'Networking', 'Load balancing', 'DNS'],
     data: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'Kafka', 'RabbitMQ', 'Solr'],

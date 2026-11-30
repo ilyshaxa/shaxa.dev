@@ -90,7 +90,8 @@
         "Loki",
         "Alertmanager",
         "ELK",
-        "Datadog"
+        "Datadog",
+        "Sentry"
       ]
     },
     {
@@ -98,10 +99,10 @@
       "items": [
         "Linux",
         "Nginx",
-        "Apache Tomcat",
+        "Tomcat",
         "Vault",
         "Networking",
-        "Load Balancing",
+        "Load balancing",
         "DNS"
       ]
     },
@@ -112,12 +113,15 @@
       ]
     },
     {
-      "label": "Ma'lumotlar bazalari",
+      "label": "Ma'lumotlar",
       "items": [
         "PostgreSQL",
         "MySQL",
         "MongoDB",
-        "Redis"
+        "Redis",
+        "Kafka",
+        "RabbitMQ",
+        "Solr"
       ]
     },
     {

@@ -27,7 +27,7 @@ CAREER BACKGROUND:
 SKILLS (only these; do not claim others):
 Cloud: AWS, GCP
 Containers: Docker
-CI/CD: Jenkins, GitLab CI, GitHub Actions
+CI/CD: Git, Jenkins, GitLab CI, GitHub Actions
 Observability: Prometheus, Grafana, Loki, Alertmanager, ELK, Datadog, Sentry
 Systems: Linux, Nginx, Tomcat, Vault, Networking, Load balancing, DNS
 Data: PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ, Solr
