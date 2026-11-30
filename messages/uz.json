@@ -71,7 +71,7 @@
       "experience": "Tajriba",
       "stack": "Texnologiyalar",
       "education": "Ta'lim",
-      "certifications": "Sertifikatlar",
+      "certifications": "Kurslar va sertifikatlar",
       "languages": "Tillar"
     },
     "languages": {
@@ -81,7 +81,22 @@
         "basic": "Boshlang'ich (A1)"
       }
     },
-    "certificationExpired": "Amal qilish muddati {year}-yilda tugagan"
+    "certificationExpired": "Amal qilish muddati {year}-yilda tugagan",
+    "certificateCount": "{count, plural, one {# ta sertifikat} other {# ta sertifikat}}",
+    "months": [
+      "Yanvar",
+      "Fevral",
+      "Mart",
+      "Aprel",
+      "May",
+      "Iyun",
+      "Iyul",
+      "Avgust",
+      "Sentyabr",
+      "Oktyabr",
+      "Noyabr",
+      "Dekabr"
+    ]
   },
   "projects": {
     "title": "Loyihalar",

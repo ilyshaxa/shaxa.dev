@@ -1,9 +1,10 @@
 'use client';
 
 import { useMemo } from 'react';
-import { Award, ChevronDown, Download, GraduationCap } from 'lucide-react';
+import { ChevronDown, Download, GraduationCap } from 'lucide-react';
 import { useMessages, useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/button';
+import { CertificationList } from '@/components/certification-list';
 import { CvMenu } from '@/components/cv-menu';
 import { ExperienceList } from '@/components/experience-list';
 import { GroupedList, GroupedListItem } from '@/components/grouped-list';
@@ -28,8 +29,6 @@ export default function AboutPage() {
   const t = useTranslations('about');
   const tHero = useTranslations('home.hero');
   const tProfile = useTranslations('profile');
-  // 'YYYY-MM', the same shape as a certificate's `expires`.
-  const today = new Date().toISOString().slice(0, 7);
 
   return (
     <div className="section-stack pb-24 md:pb-32">
@@ -96,29 +95,7 @@ export default function AboutPage() {
 
       <section id="certifications" className="page-container scroll-mt-20">
         <SectionHeader title={t('headings.certifications')} />
-        <GroupedList>
-          {profile.certifications.map((certification) => (
-            <GroupedListItem
-              key={certification.slug}
-              leading={
-                <LogoTile>
-                  <Award className="size-5 text-muted-foreground" />
-                </LogoTile>
-              }
-              title={certification.title}
-              // Year only: Chromium has no Uzbek month names, so a month-and-year date renders as "2026 M09" in uz.
-              subtitle={[
-                certification.issuer,
-                certification.result,
-                certification.issued.slice(0, 4),
-                certification.expires && certification.expires <= today && t('certificationExpired', { year: certification.expires.slice(0, 4) }),
-              ]
-                .filter(Boolean)
-                .join(' · ')}
-              href={certification.url}
-            />
-          ))}
-        </GroupedList>
+        <CertificationList certifications={profile.certifications} />
       </section>
 
       <section id="languages" className="page-container scroll-mt-20">

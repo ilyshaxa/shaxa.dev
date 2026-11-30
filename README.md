@@ -9,7 +9,7 @@ A quiet, Apple-style site: one 980px content column, a black-and-white palette w
 | Route | What it shows |
 | --- | --- |
 | `/<locale>` | Hero, selected work, experience, stack, contact |
-| `/<locale>/about` | Intro, experience, stack, education, certifications, languages |
+| `/<locale>/about` | Intro, experience, stack, education, courses and certificates (grouped by issuer), languages |
 | `/<locale>/about/<slug>` | One job: what I did, company, dates, type, technologies |
 | `/<locale>/projects` | All projects |
 | `/<locale>/projects/<slug>` | One project: media viewer (zoom, pan, fullscreen), what I built, spec sheet |
@@ -108,7 +108,7 @@ Facts and copy are separate, and the CV and the site must agree.
 
 ### Adding a certification
 
-Add an entry to `profileData.certifications` in `data.ts` (title and issuer are proper names and stay untranslated; `url`, `expires` and `result` are optional) and the same line to the `CERTIFICATIONS` block in `src/lib/chat-system-prompt.ts`. `npm test` fails if the two differ.
+Add an entry to `profileData.certifications` in `data.ts` (title and issuer are proper names and stay untranslated; `url`, `expires` and `result` are optional; the page groups entries by `issuer`) and the same line to the `CERTIFICATIONS` block in `src/lib/chat-system-prompt.ts`. `npm test` fails if the two differ.
 
 ### Tests that guard the content
 

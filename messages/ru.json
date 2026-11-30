@@ -71,7 +71,7 @@
       "experience": "Опыт",
       "stack": "Стек",
       "education": "Образование",
-      "certifications": "Сертификаты",
+      "certifications": "Курсы и сертификаты",
       "languages": "Языки"
     },
     "languages": {
@@ -81,7 +81,22 @@
         "basic": "Базовый (A1)"
       }
     },
-    "certificationExpired": "Срок действия истёк в {year}"
+    "certificationExpired": "Срок действия истёк в {year}",
+    "certificateCount": "{count, plural, one {# сертификат} few {# сертификата} many {# сертификатов} other {# сертификата}}",
+    "months": [
+      "Январь",
+      "Февраль",
+      "Март",
+      "Апрель",
+      "Май",
+      "Июнь",
+      "Июль",
+      "Август",
+      "Сентябрь",
+      "Октябрь",
+      "Ноябрь",
+      "Декабрь"
+    ]
   },
   "projects": {
     "title": "Проекты",

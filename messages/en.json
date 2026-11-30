@@ -71,7 +71,7 @@
       "experience": "Experience",
       "stack": "Stack",
       "education": "Education",
-      "certifications": "Certifications",
+      "certifications": "Courses & certificates",
       "languages": "Languages"
     },
     "languages": {
@@ -81,7 +81,22 @@
         "basic": "Basic (A1)"
       }
     },
-    "certificationExpired": "Expired {year}"
+    "certificationExpired": "Expired {year}",
+    "certificateCount": "{count, plural, one {# certificate} other {# certificates}}",
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ]
   },
   "projects": {
     "title": "Projects",
