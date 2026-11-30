@@ -17,15 +17,17 @@ interface GroupedListItemProps {
   trailing?: React.ReactNode;
   /** Internal paths use next/link; http(s) opens a new tab; mailto:/tel: open natively. */
   href?: string;
+  /** Show the chevron on an external link too, where it should match the rows beside it. */
+  chevron?: boolean;
 }
 
 const rowClass = 'flex min-h-14 items-center gap-4 px-5 py-3';
 const pressableClass =
   'transition-colors focus-visible:-outline-offset-2 hover:bg-black/[0.02] active:bg-black/[0.05] dark:hover:bg-white/[0.03] dark:active:bg-white/[0.07]';
 
-export function GroupedListItem({ leading, title, subtitle, trailing, href }: GroupedListItemProps) {
+export function GroupedListItem({ leading, title, subtitle, trailing, href, chevron }: GroupedListItemProps) {
   const isExternal = href?.startsWith('http') ?? false;
-  const TrailingIcon = isExternal ? ExternalLink : ChevronRight;
+  const TrailingIcon = isExternal && !chevron ? ExternalLink : ChevronRight;
 
   const content = (
     <>

@@ -240,6 +240,7 @@ export default function ContactPage() {
             title={`@${profile.telegram.split('/').pop()}`}
             subtitle="Telegram"
             href={profile.telegram}
+            chevron
           />
           <GroupedListItem leading={<RowIcon icon={MapPin} />} title={tProfile('location')} subtitle={t('info.location')} />
         </GroupedList>
