@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/button';
 import { ContactCta } from '@/components/contact-cta';
 import { CvMenu } from '@/components/cv-menu';
 import { ExperienceList } from '@/components/experience-list';
-import { ProjectRow } from '@/components/project-row';
+import { ProjectList } from '@/components/project-list';
 import { SectionHeader } from '@/components/section-header';
 import { StackList } from '@/components/stack-list';
 import { StatusDot } from '@/components/status-dot';
@@ -95,22 +95,18 @@ export default function Home() {
 
       <section className="page-container">
         <SectionHeader
-          title={t('work.title')}
-          action={<SeeMore href={`/${locale}/projects`}>{t('work.all')}</SeeMore>}
-        />
-        <div className="flex flex-col gap-4">
-          {featured.map((project) => (
-            <ProjectRow key={project.slug} project={project} />
-          ))}
-        </div>
-      </section>
-
-      <section className="page-container">
-        <SectionHeader
           title={t('experience.title')}
           action={<SeeMore href={`/${locale}/about`}>{t('experience.more')}</SeeMore>}
         />
         <ExperienceList experiences={experiences} />
+      </section>
+
+      <section className="page-container">
+        <SectionHeader
+          title={t('work.title')}
+          action={<SeeMore href={`/${locale}/projects`}>{t('work.all')}</SeeMore>}
+        />
+        <ProjectList projects={featured} />
       </section>
 
       <section className="page-container">
