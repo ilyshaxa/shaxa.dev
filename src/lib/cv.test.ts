@@ -24,10 +24,10 @@ const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf
 const cv = Object.fromEntries(locales.map((l) => [l, JSON.parse(read(`../../cv/content/${l}.json`))])) as Record<Locale, CvContent>;
 const site = Object.fromEntries(locales.map((l) => [l, read(`../../messages/${l}.json`)])) as Record<Locale, string>;
 
-// Same list as CUT_SKILLS in data.test.ts: skills no CV line, job entry or project shows.
+// CUT_SKILLS in data.test.ts minus Git, which the CV lists and the site shows under each job.
 const CUT_SKILLS = [
   'Azure', 'Alibaba Cloud', 'DigitalOcean', 'Kubernetes', 'Podman', 'Containerd', 'Helm', 'Terraform', 'Ansible', 'Pulumi',
-  'CloudFormation', 'ARM Templates', 'CDK', 'CircleCI', 'Azure DevOps', 'ArgoCD', 'Elasticsearch', 'DynamoDB', 'Git', 'YAML', 'JSON',
+  'CloudFormation', 'ARM Templates', 'CDK', 'CircleCI', 'Azure DevOps', 'ArgoCD', 'Elasticsearch', 'DynamoDB', 'YAML', 'JSON',
 ];
 // Figures that sit in CV text but not in a site message as such (the ISUP protocol version).
 const ALLOWED_NUMBERS = ['5.0'];
@@ -56,8 +56,8 @@ test('every locale lists the same experience entries, bullet counts and skills r
     skills.forEach((row, i) => assert.deepEqual(row.items, cv.en.skills[i].items, `${l} skills row ${i}`));
   }
   const [kpi, praaktis, datasite] = cv.en.experience.map((e) => e.bullets.length);
-  assert.ok(kpi >= 4 && kpi <= 5, 'KPI has 4-5 bullets');
-  assert.ok(praaktis >= 4 && praaktis <= 5, 'PraaktisGo has 4-5 bullets');
+  assert.ok(kpi >= 4 && kpi <= 6, 'KPI has 4-6 bullets');
+  assert.ok(praaktis >= 4 && praaktis <= 6, 'PraaktisGo has 4-6 bullets');
   assert.ok(datasite >= 2 && datasite <= 3, 'DataSite has 2-3 bullets');
 });
 

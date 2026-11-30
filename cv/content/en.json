@@ -22,7 +22,7 @@
     "github": "github.com/ilyshaxa",
     "site": "shaxa.dev"
   },
-  "summary": "DevOps / Cloud Engineer with over three years of experience running production infrastructure on AWS and GCP. I build CI/CD pipelines, observability stacks and Linux-based environments that stay up: 99.9% uptime, deployments 50% faster and cloud spend down 20%. Based in Tashkent; open to on-site, hybrid and remote roles.",
+  "summary": "DevOps / Cloud Engineer with over three years of experience running production infrastructure on AWS and GCP. I build CI/CD pipelines, observability stacks and Linux environments. Results include 99.9% uptime, 50% shorter deployment times and 20% lower AWS costs. Based in Tashkent; open to on-site, hybrid and remote roles.",
   "experience": [
     {
       "role": "DevOps Engineer",
@@ -34,7 +34,8 @@
         "Cut monthly AWS costs by 20% by optimizing EC2 and S3 usage and adopting Savings Plans.",
         "Prevented production outages by finding Tomcat thread-exhaustion bottlenecks and adding automated recovery.",
         "Designed a secure cloud attendance integration for Hikvision face-recognition devices over ISUP 5.0 (outbound TLS), removing inbound exposure at client sites.",
-        "Upgraded a legacy GitLab Omnibus installation to the latest stable release and automated database schema sync across dev, stage and prod with a Python CLI."
+        "Upgraded a legacy GitLab Omnibus installation to the latest stable release.",
+        "Automated database schema sync across dev, stage and prod with a Python CLI."
       ]
     },
     {
@@ -47,7 +48,8 @@
         "Reached 99.9% uptime with proactive monitoring, alerting and incident prevention.",
         "Cut deployment time by 50% with Jenkins CI/CD automation and Docker-standardized environments.",
         "Hardened IAM, segmented networks and enforced controlled access across AWS and GCP.",
-        "Secured $100K in Google Cloud credits (GFS Cloud Program 2024) and $10K in AWS Activate Portfolio credits; documented architecture and deployment workflows for onboarding."
+        "Secured $100K in Google Cloud credits (GFS Cloud Program 2024) and $10K in AWS Activate Portfolio credits.",
+        "Documented architecture and deployment workflows for onboarding."
       ]
     },
     {
@@ -72,6 +74,7 @@
     {
       "label": "CI/CD",
       "items": [
+        "Git",
         "Jenkins",
         "GitLab CI",
         "GitHub Actions"
@@ -126,7 +129,7 @@
   "education": {
     "school": "Tashkent State University of Economics",
     "degree": "Bachelor's degree in Economics",
-    "dates": "2022 – 2027"
+    "dates": "Expected 2027"
   },
   "languages": [
     "Uzbek (native)",
