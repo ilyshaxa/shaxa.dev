@@ -18,6 +18,7 @@ interface CvContent {
   skills: { label: string; items: string[] }[];
   education: { school: string; degree: string; dates: string };
   languages: string[];
+  certifications: { source: string; items: { title: string; url: string }[] };
 }
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8');
@@ -94,6 +95,24 @@ test('no site-only skills and no AWS certification claim', () => {
   }
 });
 
+test('the CV lists three of the site certificates, with the same links, issuer and year', () => {
+  const onSite = getProfile().certifications;
+  for (const l of locales) {
+    const { source, items } = cv[l].certifications;
+    assert.deepEqual(
+      items.map((item) => item.title),
+      ['Learning Linux Basics Course & Labs', 'Fundamentals of DevOps', '12 Factor App'],
+      `${l} certificate titles`
+    );
+    for (const { title, url } of items) {
+      const match = onSite.find((certification) => certification.url === url);
+      assert.ok(match, `${l}: ${url} is not on the site`);
+      assert.equal(title, match.title, `${l}: ${url} has another title on the site`);
+      assert.equal(source, `${match.issuer}, ${match.issued.slice(0, 4)}`, `${l}: ${title} issuer and year`);
+    }
+  }
+});
+
 test('the header names the DevOps / Cloud role and no system administrator title', () => {
   for (const l of locales) {
     assert.ok(cv[l].titles.includes('DevOps') && cv[l].titles.includes('Cloud'), `${l} titles`);
@@ -108,8 +127,12 @@ test('the rendered CV has working links, one h1, ordered sections and one part-t
     assert.ok(html.includes('href="tel:+998937665010"'));
     assert.ok(html.includes('href="https://t.me/shaxadev"'));
     assert.equal(html.match(/<h1>/g)?.length, 1);
-    const { summary, experience, skills, education, languages } = cv[l].labels;
-    const at = [summary, experience, skills, education, languages].map((label) => html.indexOf(`<h2>${label}</h2>`));
+    for (const { title, url } of cv[l].certifications.items) {
+      assert.ok(html.includes(`<a href="${url}">${title.replace('&', '&amp;')}</a>`), `${l} link to ${title}`);
+    }
+    assert.ok(html.includes(`href="https://shaxa.dev/${l}/about#certifications"`), `${l} link to all certificates`);
+    const { summary, experience, skills, certifications, education, languages } = cv[l].labels;
+    const at = [summary, experience, skills, certifications, education, languages].map((label) => html.indexOf(`<h2>${label.replace('&', '&amp;')}</h2>`));
     assert.ok(at.every((i) => i > 0) && [...at].sort((a, b) => a - b).join() === at.join(), `${l} section order`);
     assert.equal(html.split(`<span class="badge">${cv[l].labels.part}</span>`).length - 1, 1, `${l} part-time badge`);
     assert.equal(html.split(`<span class="badge">${cv[l].labels.full}</span>`).length - 1, 1, `${l} full-time badge`);

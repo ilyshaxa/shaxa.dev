@@ -6,6 +6,8 @@
     "summary": "Summary",
     "experience": "Experience",
     "skills": "Skills",
+    "certifications": "Courses & certificates",
+    "allCertificates": "All certificates",
     "education": "Education",
     "languages": "Languages",
     "full": "Full-time",
@@ -126,6 +128,14 @@
       ]
     }
   ],
+  "certifications": {
+    "source": "KodeKloud, 2026",
+    "items": [
+      { "title": "Learning Linux Basics Course & Labs", "url": "https://learn.kodekloud.com/learn/certificate/18f301d5-f102-4bee-8518-9989d25b18fb" },
+      { "title": "Fundamentals of DevOps", "url": "https://learn.kodekloud.com/learn/certificate/6c57cfa2-8b55-43be-80dd-156101287b29" },
+      { "title": "12 Factor App", "url": "https://learn.kodekloud.com/learn/certificate/93c76b1a-d5c4-43a5-91c6-6759f1ddb6e3" }
+    ]
+  },
   "education": {
     "school": "Tashkent State University of Economics",
     "degree": "Bachelor's degree in Economics",
