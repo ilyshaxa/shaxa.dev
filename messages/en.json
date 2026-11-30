@@ -279,7 +279,7 @@
       "kpi-com-devops-engineer": {
         "position": "DevOps engineer",
         "duration": "May 2023 – Oct 2026",
-        "summary": "Observability, secure device-to-cloud integration and AWS cost optimization.",
+        "summary": "Incident response time down 60%, AWS costs down 20% and secure device-to-cloud integration.",
         "points": [
           "Built a central observability stack with Prometheus, Grafana, Loki and Alertmanager, cutting incident response time by 60%.",
           "Designed a secure attendance integration for Hikvision face-recognition devices over ISUP 5.0 with outbound TLS, so client sites need no inbound exposure and other systems integrate through an API.",
