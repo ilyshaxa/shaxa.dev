@@ -21,7 +21,7 @@ const nextConfig: NextConfig = {
         hostname: 'vercel.com',
       },
     ],
-    qualities: [25, 50, 75, 100],
+    qualities: [25, 50, 75, 90, 100],
     formats: ['image/webp', 'image/avif'],
     minimumCacheTTL: 31536000, // 1 year for better caching
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],

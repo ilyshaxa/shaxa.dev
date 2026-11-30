@@ -33,7 +33,7 @@ export function StructuredData() {
       "jobTitle": profile.title,
       "description": bio,
       "url": localeUrl,
-      "image": `${primaryDomain}/images/profile.jpg`,
+      "image": `${primaryDomain}/images/profile-2026-v2.jpg`,
       "email": profile.email,
       "telephone": profile.phone,
       "address": {

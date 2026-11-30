@@ -50,12 +50,12 @@ export default function Home() {
         >
           <div className="size-28 overflow-hidden rounded-full ring-1 ring-border md:order-2 md:size-[270px]">
             <Image
-              src="/images/profile.jpg"
+              src="/images/profile-2026-v2.jpg"
               alt="Shaxriyor Jabborov"
-              width={270}
-              height={270}
+              width={540}
+              height={540}
               className="size-full object-cover"
-              quality={75}
+              quality={90}
               priority
               fetchPriority="high"
               placeholder="blur"
