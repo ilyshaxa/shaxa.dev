@@ -49,17 +49,18 @@ export default function AboutPage() {
         </CvMenu>
       </section>
 
-      <section className="page-container">
+      {/* Section ids are link targets (/about#stack); the scroll margin keeps each heading clear of the navigation bar. */}
+      <section id="experience" className="page-container scroll-mt-20">
         <SectionHeader title={t('headings.experience')} />
         <ExperienceList experiences={experiences} showSummary />
       </section>
 
-      <section className="page-container">
+      <section id="stack" className="page-container scroll-mt-20">
         <SectionHeader title={t('headings.stack')} />
         <StackList stack={profile.stack} />
       </section>
 
-      <section className="page-container">
+      <section id="education" className="page-container scroll-mt-20">
         <SectionHeader title={t('headings.education')} />
         <GroupedList>
           {education.map((edu) => {
@@ -93,7 +94,7 @@ export default function AboutPage() {
         </GroupedList>
       </section>
 
-      <section className="page-container">
+      <section id="certifications" className="page-container scroll-mt-20">
         <SectionHeader title={t('headings.certifications')} />
         <GroupedList>
           {profile.certifications.map((certification) => (
@@ -120,7 +121,7 @@ export default function AboutPage() {
         </GroupedList>
       </section>
 
-      <section className="page-container">
+      <section id="languages" className="page-container scroll-mt-20">
         <SectionHeader title={t('headings.languages')} />
         <GroupedList>
           {profile.languages.map((language) => (
