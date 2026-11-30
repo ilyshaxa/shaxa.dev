@@ -61,6 +61,7 @@ EDUCATION:
 - Bachelor's in Economics, Tashkent State University of Economics (2022 - 2027, part-time): Economics degree, attends university for 2 months each year as part of the part-time program.
 
 CERTIFICATIONS (only these; do not claim others):
+- Learning Linux Basics Course & Labs (KodeKloud, November 30, 2026)
 - Fundamentals of DevOps (KodeKloud, September 2, 2026)
 - DevOps Pre-Requisite Course (KodeKloud, September 1, 2026)
 - 12 Factor App (KodeKloud, April 27, 2026)

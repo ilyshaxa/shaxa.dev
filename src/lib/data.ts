@@ -178,6 +178,14 @@ const profileData: Profile = {
   ],
   certifications: [
     {
+      slug: 'kodekloud-learning-linux-basics',
+      title: 'Learning Linux Basics Course & Labs',
+      issuer: 'KodeKloud',
+      issued: '2026-11-30',
+      url: 'https://learn.kodekloud.com/learn/certificate/18f301d5-f102-4bee-8518-9989d25b18fb',
+      credentialId: '18f301d5-f102-4bee-8518-9989d25b18fb',
+    },
+    {
       slug: 'kodekloud-fundamentals-of-devops',
       title: 'Fundamentals of DevOps',
       issuer: 'KodeKloud',
