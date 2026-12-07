@@ -190,3 +190,11 @@ test('the expected graduation sits on its own line under the degree', () => {
     );
   }
 });
+
+test('the portfolio link carries a browser icon, as the Telegram link does', () => {
+  for (const l of locales) {
+    const html = renderHtml(cv[l]);
+    assert.match(html, /<a class="icon-link" href="https:\/\/shaxa\.dev"><svg [^>]*aria-label="Website"[^>]*>.*?<\/svg>shaxa\.dev<\/a>/, `${l} portfolio link`);
+    assert.match(html, /<a class="icon-link" href="https:\/\/t\.me\/shaxadev"><svg /, `${l} Telegram link`);
+  }
+});
