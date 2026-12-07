@@ -16,8 +16,8 @@ h1 { font-size: 24pt; line-height: 1.1; font-weight: 650; letter-spacing: -0.02e
 .titles + .contact { margin-top: 3.4mm; }
 .contact > * { white-space: nowrap; }
 .contact > *:not(:last-child)::after { content: "·"; margin: 0 2.2mm; color: #aeaeb2; }
-.icon-link svg { width: 2.8mm; height: 2.8mm; margin-right: 0.9mm; vertical-align: -0.45mm; fill: currentColor; }
-.icon-link svg.stroked { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.with-icon svg { width: 2.8mm; height: 2.8mm; margin-right: 0.9mm; vertical-align: -0.45mm; fill: currentColor; }
+.with-icon svg.stroked { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .photo { width: 26mm; height: 31.2mm; object-fit: cover; border-radius: 3mm; flex: none; }
 section { margin-top: 3.4mm; }
 h2 { font-size: 8pt; font-weight: 650; letter-spacing: 0.09em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.4mm; }

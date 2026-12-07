@@ -191,10 +191,14 @@ test('the expected graduation sits on its own line under the degree', () => {
   }
 });
 
-test('the portfolio link carries a browser icon, as the Telegram link does', () => {
+test('every contact item in the header carries its icon', () => {
   for (const l of locales) {
-    const html = renderHtml(cv[l]);
-    assert.match(html, /<a class="icon-link" href="https:\/\/shaxa\.dev"><svg [^>]*aria-label="Website"[^>]*>.*?<\/svg>shaxa\.dev<\/a>/, `${l} portfolio link`);
-    assert.match(html, /<a class="icon-link" href="https:\/\/t\.me\/shaxadev"><svg /, `${l} Telegram link`);
+    const rows = renderHtml(cv[l]).match(/<p class="contact">.*?<\/p>/g) ?? [];
+    const items = rows.join('').match(/<(a|span) class="with-icon"[^>]*><svg [^>]*aria-label="[^"]+"/g) ?? [];
+    assert.deepEqual(
+      items.map((item) => item.match(/aria-label="([^"]+)"/)?.[1]),
+      ['Location', 'Email', 'Phone', 'Telegram', 'LinkedIn', 'GitHub', 'Website'],
+      `${l} header icons`
+    );
   }
 });
