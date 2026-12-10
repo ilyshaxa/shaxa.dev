@@ -92,6 +92,15 @@ test('every percentage and dollar figure in the prompt is on the site', () => {
   for (const figure of figures(SYSTEM_PROMPT)) assert.ok(onSite.has(figure), `${figure} is in the prompt but not in the site copy`);
 });
 
+test('the EXPERIENCE bullets are exactly the CV bullets', () => {
+  const listed = blockAfter(/^EXPERIENCE\b/).filter((line) => !line.endsWith(':'));
+  const cv = JSON.parse(readFileSync(new URL('../../cv/content/en.json', import.meta.url), 'utf8'));
+  const expected = (cv.experience as { bullets: string[] }[]).flatMap((job) =>
+    job.bullets.map((bullet) => `- ${bullet.replace(/\.$/, '')}`)
+  );
+  assert.deepEqual(listed, expected);
+});
+
 test('languages and their levels match the site', () => {
   for (const { name, level } of getProfile().languages) {
     const expected = `- ${name}: ${messages.about.languages.level[level]}`;

@@ -55,10 +55,10 @@ test('every experience has complete copy in every locale', () => {
       for (const field of ['position', 'duration', 'summary']) {
         assert.ok(typeof entry[field] === 'string' && entry[field], `${locale} ${experience.slug} is missing ${field}`);
       }
-      assert.ok(Array.isArray(entry.points) && entry.points.length >= 3, `${locale} ${experience.slug} needs at least 3 points`);
+      assert.ok(Array.isArray(entry.points) && entry.points.length >= 2, `${locale} ${experience.slug} needs at least 2 points`);
     }
     const localized = localizeExperiences(experiences, messages[locale]);
-    assert.ok(localized.every((experience) => experience.summary && experience.points.length >= 3), `${locale} localizeExperiences lost copy`);
+    assert.ok(localized.every((experience) => experience.summary && experience.points.length >= 2), `${locale} localizeExperiences lost copy`);
   }
 });
 

@@ -36,27 +36,22 @@ CURRENTLY LEARNING (say he is deepening these skills; not used at work; never pr
 
 EXPERIENCE:
 - DevOps Engineer at KPI (May 2023 - October 2026)(Full-time, ended):
-  - Built a central observability stack (Prometheus, Grafana, Loki, Alertmanager), cutting incident response time by 60%
-  - Designed a secure attendance integration for Hikvision face-recognition devices over ISUP 5.0 with outbound TLS, so client sites need no inbound exposure
-  - Deployed a custom Python-based Prometheus exporter that exposes business KPIs for real-time monitoring
-  - Automated database schema synchronization across dev, stage and prod with a Python CLI tool
-  - Cut monthly AWS costs by 20% (EC2 and S3 optimization, Savings Plans)
+  - Built a centralized observability stack (Prometheus, Grafana, Loki, Alertmanager), cutting incident response time by 60%
+  - Cut monthly AWS costs by 20% by optimizing EC2 and S3 usage and adopting Savings Plans
   - Prevented production outages by finding Tomcat thread-exhaustion bottlenecks and adding automated recovery
-  - Upgraded the legacy GitLab Omnibus installation to the latest stable release
-  - Deployed and managed Docker-based applications across environments and automated builds with Jenkins
+  - Designed a secure cloud attendance integration for Hikvision face-recognition devices over ISUP 5.0 (outbound TLS), removing inbound exposure at client sites
+  - Upgraded a legacy GitLab Omnibus installation to the latest stable release
+  - Automated database schema sync across dev, stage and prod with a Python CLI
 - DevOps Engineer at PraaktisGo (January 2025 - July 2026)(Part-time, ended):
-  - Led a zero-downtime migration of production AWS infrastructure to a new account and region, with no data loss
+  - Led a zero-downtime migration of production AWS infrastructure to a new account and region, with full data integrity
   - Reached 99.9% uptime with proactive monitoring, alerting and incident prevention
-  - Cut deployment time by 50% with Jenkins CI/CD automation and Docker-based environment standardization
-  - Designed cross-cloud cost tracking and performance monitoring for a hybrid-cloud strategy
+  - Cut deployment time by 50% with Jenkins CI/CD automation and Docker-standardized environments
+  - Hardened IAM, segmented networks and enforced controlled access across AWS and GCP
   - Secured $100K in Google Cloud credits (GFS Cloud Program 2024) and $10K in AWS Activate Portfolio credits
-  - Cut operational overhead by 15% through the Google Workspace Business Plan and cloud cost governance
-  - Enforced security best practices across AWS and GCP (IAM hardening, network segmentation, controlled access policies)
-  - Documented the architecture, deployment workflows and operating standards
+  - Documented architecture and deployment workflows for onboarding
 - Frontend Engineer at DataSite Technology (Sep 2022 - May 2023)(Internship):
-  - Built responsive web interfaces with HTML5, CSS3, JavaScript and React
-  - Turned Figma designs into production-ready pages
-  - Worked with backend and DevOps teams and got early exposure to deployment workflows and version control
+  - Built responsive web interfaces with HTML5, CSS3, JavaScript and React, turning Figma designs into production-ready pages
+  - Worked with backend and DevOps teams, gaining early exposure to deployment workflows and version control
 
 EDUCATION:
 - Bachelor's in Economics, Tashkent State University of Economics (2022 - 2027, part-time): Economics degree, attends university for 2 months each year as part of the part-time program.

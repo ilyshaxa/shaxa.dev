@@ -283,14 +283,12 @@
         "duration": "May 2023 – Oct 2026",
         "summary": "Incident response time down 60%, AWS costs down 20% and secure device-to-cloud integration.",
         "points": [
-          "Built a central observability stack with Prometheus, Grafana, Loki and Alertmanager, cutting incident response time by 60%.",
-          "Designed a secure attendance integration for Hikvision face-recognition devices over ISUP 5.0 with outbound TLS, so client sites need no inbound exposure and other systems integrate through an API.",
-          "Deployed a custom Python-based Prometheus exporter that exposes business KPIs for real-time monitoring.",
-          "Automated database schema synchronization across dev, stage and prod with a Python CLI tool, reducing manual errors.",
+          "Built a centralized observability stack (Prometheus, Grafana, Loki, Alertmanager), cutting incident response time by 60%.",
           "Cut monthly AWS costs by 20% by optimizing EC2 and S3 usage and adopting Savings Plans.",
           "Prevented production outages by finding Tomcat thread-exhaustion bottlenecks and adding automated recovery.",
-          "Upgraded the legacy GitLab Omnibus installation to the latest stable release, strengthening CI/CD security and performance.",
-          "Deployed and managed Docker-based applications across environments and automated builds with Jenkins."
+          "Designed a secure cloud attendance integration for Hikvision face-recognition devices over ISUP 5.0 (outbound TLS), removing inbound exposure at client sites.",
+          "Upgraded a legacy GitLab Omnibus installation to the latest stable release.",
+          "Automated database schema sync across dev, stage and prod with a Python CLI."
         ]
       },
       "praaktisgo-devops-engineer": {
@@ -298,14 +296,12 @@
         "duration": "Jan 2025 – Jul 2026",
         "summary": "Zero-downtime AWS migration, Jenkins CI/CD and 99.9% uptime.",
         "points": [
-          "Led a zero-downtime migration of production AWS infrastructure to a new account and region, with no data loss.",
+          "Led a zero-downtime migration of production AWS infrastructure to a new account and region, with full data integrity.",
           "Reached 99.9% uptime with proactive monitoring, alerting and incident prevention.",
-          "Cut deployment time by 50% with Jenkins CI/CD automation and Docker-based environment standardization.",
-          "Designed cross-cloud cost tracking and performance monitoring to support a hybrid-cloud strategy.",
+          "Cut deployment time by 50% with Jenkins CI/CD automation and Docker-standardized environments.",
+          "Hardened IAM, segmented networks and enforced controlled access across AWS and GCP.",
           "Secured $100K in Google Cloud credits (GFS Cloud Program 2024) and $10K in AWS Activate Portfolio credits.",
-          "Cut operational overhead by 15% through the Google Workspace Business Plan and cloud cost governance.",
-          "Enforced security best practices across AWS and GCP, including IAM hardening, network segmentation and controlled access policies.",
-          "Documented the architecture, deployment workflows and operating standards to help onboarding and continuity."
+          "Documented architecture and deployment workflows for onboarding."
         ]
       },
       "datasite-technology-frontend-developer": {
@@ -313,9 +309,8 @@
         "duration": "Sep 2022 – May 2023",
         "summary": "Responsive React interfaces built from Figma designs.",
         "points": [
-          "Built responsive web interfaces with HTML5, CSS3, JavaScript and React.",
-          "Turned Figma designs into production-ready pages.",
-          "Worked with backend and DevOps teams and got early exposure to deployment workflows and version control."
+          "Built responsive web interfaces with HTML5, CSS3, JavaScript and React, turning Figma designs into production-ready pages.",
+          "Worked with backend and DevOps teams, gaining early exposure to deployment workflows and version control."
         ]
       }
     },

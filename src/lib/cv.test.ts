@@ -202,3 +202,17 @@ test('every contact item in the header carries its icon', () => {
     );
   }
 });
+
+test('each job page lists exactly the CV bullets for that job', () => {
+  // The site writes decimals the local way (99,9%) and speaks in the first person in Uzbek (qildim, CV: qildi).
+  const normalize = (text: string) => text.replace(/(\d),(\d)/g, '$1.$2').replace(/dim\b/g, 'di');
+  for (const l of locales) {
+    const jobs = Object.values(JSON.parse(site[l]).data.experiences as Record<string, { points: string[] }>);
+    assert.deepEqual(
+      jobs.map((job) => job.points.map(normalize)),
+      cv[l].experience.map((job) => job.bullets.map(normalize)),
+      l
+    );
+  }
+});
+

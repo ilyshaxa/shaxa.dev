@@ -283,14 +283,12 @@
         "duration": "May 2023 – oktyabr 2026",
         "summary": "Incident'ga javob berish vaqti 60% ga, AWS xarajatlari 20% ga kamaydi; qurilmalar bulutga xavfsiz ulandi.",
         "points": [
-          "Prometheus, Grafana, Loki va Alertmanager asosida markazlashtirilgan observability stekini qurdim, bu hodisalarga javob berish vaqtini 60% ga qisqartirdi.",
-          "Hikvision yuzni tanish qurilmalari uchun ISUP 5.0 va chiquvchi TLS asosida xavfsiz davomat integratsiyasini loyihaladim: mijoz joylarida kiruvchi ulanish kerak emas, boshqa tizimlar esa API orqali ulanadi.",
-          "Biznes KPI'larini real vaqtda monitoring qilish uchun Python'dagi maxsus Prometheus eksporterini joriy etdim.",
-          "Dev, stage va prod muhitlari o'rtasida ma'lumotlar bazasi sxemalarini sinxronlashni Python CLI vositasi bilan avtomatlashtirdim, bu qo'lda yo'l qo'yiladigan xatolarni kamaytirdi.",
-          "EC2 va S3 foydalanishini optimallashtirib, Savings Plans'ga o'tib, AWS oylik xarajatlarini 20% ga kamaytirdim.",
-          "Tomcat'da oqimlar tugashi bilan bog'liq to'siqlarni topib, avtomatik tiklashni qo'shib, production uzilishlarining oldini oldim.",
-          "Eskirgan GitLab Omnibus'ni oxirgi barqaror versiyaga yangilab, CI/CD xavfsizligi va tezligini oshirdim.",
-          "Docker asosidagi ilovalarni turli muhitlarda joylashtirdim va boshqardim, build'larni Jenkins bilan avtomatlashtirdim."
+          "Markazlashtirilgan observability stack'ni (Prometheus, Grafana, Loki, Alertmanager) qurib, incident'ga javob berish vaqtini 60% ga qisqartirdim.",
+          "EC2 va S3 sarfini optimallashtirib, Savings Plans'ni joriy qildim va oylik AWS xarajatlarini 20% ga tushirdim.",
+          "Tomcat thread exhaustion bottleneck'larini aniqlab, avtomatik tiklashni joriy etib, production uzilishlarining oldini oldim.",
+          "Hikvision yuzni aniqlash qurilmalari uchun ISUP 5.0 (outbound TLS) asosida xavfsiz bulutli davomat integratsiyasini ishlab chiqdim, mijoz saytlarida inbound ochiqlikni bartaraf etdim.",
+          "Eskirgan GitLab Omnibus'ni so'nggi barqaror versiyaga yangiladim.",
+          "Python CLI orqali dev, stage va prod orasida ma'lumotlar bazasi sxemalarini sinxronlashni avtomatlashtirdim."
         ]
       },
       "praaktisgo-devops-engineer": {
@@ -298,14 +296,12 @@
         "duration": "Yanvar 2025 – iyul 2026",
         "summary": "AWS'ni to'xtovsiz ko'chirish, Jenkins CI/CD va 99,9% uptime.",
         "points": [
-          "Production AWS infratuzilmasini yangi akkaunt va regionga to'xtovsiz va ma'lumotlarni yo'qotmasdan ko'chirishga rahbarlik qildim.",
-          "Proaktiv monitoring, alerting va hodisalarning oldini olish orqali 99,9% uptime'ga erishdim.",
-          "Jenkins CI/CD avtomatlashtirishi va Docker asosida muhitlarni standartlashtirish orqali deploy vaqtini 50% ga qisqartirdim.",
-          "Gibrid bulut strategiyasini qo'llab-quvvatlash uchun bulutlararo xarajatlarni kuzatish va unumdorlik monitoringini loyihaladim.",
-          "Google Cloud'dan $100K kredit (GFS Cloud Program 2024) va AWS Activate Portfolio'dan $10K kredit jalb qildim.",
-          "Google Workspace Business rejasi va bulut xarajatlarini boshqarish amaliyotlari orqali operatsion xarajatlarni 15% ga kamaytirdim.",
-          "AWS va GCP'da xavfsizlik amaliyotlarini joriy etdim: IAM hardening, tarmoq segmentatsiyasi va nazorat ostidagi kirish siyosatlari.",
-          "Arxitektura, deploy jarayonlari va operatsion standartlarni hujjatlashtirdim — yangi a'zolarni o'rgatish va uzluksizlik uchun."
+          "Production AWS infratuzilmasini yangi akkaunt va regionga nol downtime bilan migratsiya qilishga rahbarlik qildim, ma'lumotlar yaxlitligini saqladim.",
+          "Proaktiv monitoring, alerting va incident oldini olish orqali 99,9% uptime'ga erishdim.",
+          "Jenkins bilan CI/CD avtomatlashtirish va Docker'da muhitlarni standartlashtirish orqali deploy vaqtini 50% ga qisqartirdim.",
+          "AWS va GCP'da IAM hardening, tarmoq segmentatsiyasi va nazoratli kirishni joriy etdim.",
+          "Google Cloud kreditlaridan $100K (GFS Cloud Program 2024) va AWS Activate Portfolio kreditlaridan $10K jalb qildim.",
+          "Onboarding uchun arxitektura va deploy jarayonlarini hujjatlashtirdim."
         ]
       },
       "datasite-technology-frontend-developer": {
@@ -313,9 +309,8 @@
         "duration": "Sentyabr 2022 – may 2023",
         "summary": "Figma dizaynlari asosida React'da adaptiv interfeyslar.",
         "points": [
-          "HTML5, CSS3, JavaScript va React yordamida adaptiv veb-interfeyslar yaratdim.",
-          "Figma dizaynlarini productionga tayyor sahifalarga aylantirdim.",
-          "Backend va DevOps jamoalari bilan ishladim va deploy jarayonlari hamda versiyalarni boshqarish bilan dastlabki tanishuvga ega bo'ldim."
+          "HTML5, CSS3, JavaScript va React bilan moslashuvchan veb interfeyslar yaratdim, Figma dizaynlarini production'ga tayyor sahifalarga aylantirdim.",
+          "Backend va DevOps jamoalari bilan ishlab, deploy jarayonlari va versiya nazorati bo'yicha dastlabki tajriba oldim."
         ]
       }
     },
