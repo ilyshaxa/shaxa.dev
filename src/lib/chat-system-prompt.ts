@@ -32,7 +32,7 @@ Systems: Linux, Nginx, Tomcat, Vault, Networking, Load balancing, DNS
 Data: PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ, Solr
 Scripting: Python, Bash
 
-CURRENTLY LEARNING (not used at work; never present as experience or a skill): Kubernetes, infrastructure as code
+CURRENTLY LEARNING (say he is deepening these skills; not used at work; never present as experience or a skill): Kubernetes, Terraform
 
 EXPERIENCE:
 - DevOps Engineer at KPI (May 2023 - October 2026)(Full-time, ended):

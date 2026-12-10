@@ -163,9 +163,11 @@ test('the CV English line says B2+ with no exam result', () => {
 test('what is being learned is said on both the CV and the site, and listed as a skill on neither', () => {
   for (const l of locales) {
     const intro = Object.values(JSON.parse(site[l]).about.intro).join(' ');
-    assert.ok(intro.includes('Kubernetes'), `${l} intro`);
-    assert.ok(cv[l].summary.includes('Kubernetes'), `${l} CV summary`);
-    assert.ok(!cv[l].skills.some((row) => row.items.includes('Kubernetes')), `${l} lists Kubernetes as a skill`);
+    for (const tool of ['Kubernetes', 'Terraform']) {
+      assert.ok(intro.includes(tool), `${l} intro: ${tool}`);
+      assert.ok(cv[l].summary.includes(tool), `${l} CV summary: ${tool}`);
+      assert.ok(!cv[l].skills.some((row) => row.items.includes(tool)), `${l} lists ${tool} as a skill`);
+    }
   }
 });
 

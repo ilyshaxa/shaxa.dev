@@ -102,7 +102,7 @@ test('languages and their levels match the site', () => {
 test('the prompt says he is looking for a role and keeps learning apart from experience', () => {
   const learning = lines.filter((line) => line.startsWith('CURRENTLY LEARNING'));
   assert.equal(learning.length, 1);
-  assert.ok(/not used at work/i.test(learning[0]) && learning[0].includes('Kubernetes'), learning[0]);
+  assert.ok(/not used at work/i.test(learning[0]) && learning[0].includes('Kubernetes') && learning[0].includes('Terraform'), learning[0]);
   assert.ok(/looking for his next role/i.test(SYSTEM_PROMPT), 'prompt does not say he is looking');
   assert.ok(!/Do not guess what Shaxriyor is doing now/.test(SYSTEM_PROMPT), 'the old rule is still there');
 });
