@@ -70,8 +70,8 @@ CERTIFICATIONS (only these; do not claim others):
 
 LANGUAGES:
 - Uzbek: Native
-- English: Upper-intermediate (B2), IELTS Band 6.5 (British Council, March 2022, result expired March 2024)
-- Russian: Basic (A1)
+- English: B2+
+- Russian: A1
 
 PROJECTS (ONLY mention technologies explicitly listed for each project - DO NOT assume or add other technologies):
 

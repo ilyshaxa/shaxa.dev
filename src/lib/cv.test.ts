@@ -153,12 +153,10 @@ test('renderHtml escapes markup in content and countPages counts page objects', 
   assert.equal(countPages(pdf), 2);
 });
 
-test('the CV English line carries the same level and IELTS result as the site', () => {
-  const english = getProfile().languages.find((language) => language.name === 'English');
-  assert.ok(english?.exam, 'the site has no exam result for English');
-  const { name, score, year } = english.exam;
+test('the CV English line says B2+ with no exam result', () => {
   for (const l of locales) {
-    assert.ok(cv[l].languages[1].includes(`(B2, ${name} ${score}, ${year})`), `${l}: ${cv[l].languages[1]}`);
+    assert.ok(cv[l].languages[1].endsWith('(B2+)'), `${l}: ${cv[l].languages[1]}`);
+    assert.ok(!/IELTS/i.test(JSON.stringify(cv[l])), `${l} CV mentions IELTS`);
   }
 });
 

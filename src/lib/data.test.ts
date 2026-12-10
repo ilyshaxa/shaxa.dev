@@ -113,12 +113,15 @@ test('certifications have unique slugs, a way to verify each, and issue and expi
   }
 });
 
-test('the IELTS result sits on the English line, not in the certificates', () => {
+test('English is stated as B2+ with no exam result, on the site and in every locale', () => {
   const { certifications, languages } = getProfile();
-  assert.ok(!certifications.some((certification) => certification.title === 'IELTS'), 'IELTS is still listed as a certificate');
-  const english = languages.find((language) => language.name === 'English');
-  assert.equal(english?.level, 'upperIntermediate');
-  assert.deepEqual(english?.exam, { name: 'IELTS', score: '6.5', year: '2022' });
+  assert.equal(languages.find((language) => language.name === 'English')?.level, 'upperIntermediate');
+  assert.ok(!/IELTS/i.test(JSON.stringify({ certifications, languages })), 'the profile still mentions IELTS');
+  for (const locale of ['en', 'ru', 'uz']) {
+    const text = readFileSync(`messages/${locale}.json`, 'utf8');
+    assert.equal(JSON.parse(text).about.languages.level.upperIntermediate, 'B2+', locale);
+    assert.ok(!/IELTS/i.test(text), `${locale} messages mention IELTS`);
+  }
 });
 
 test('every featured project has a short result line in every locale', () => {

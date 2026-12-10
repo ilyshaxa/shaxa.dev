@@ -80,8 +80,8 @@
     "languages": {
       "level": {
         "native": "Native",
-        "upperIntermediate": "Upper-intermediate (B2)",
-        "basic": "Basic (A1)"
+        "upperIntermediate": "B2+",
+        "basic": "A1"
       }
     },
     "certificationExpired": "Expired {year}",

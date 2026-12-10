@@ -80,8 +80,8 @@
     "languages": {
       "level": {
         "native": "Родной",
-        "upperIntermediate": "Выше среднего (B2)",
-        "basic": "Базовый (A1)"
+        "upperIntermediate": "B2+",
+        "basic": "A1"
       }
     },
     "certificationExpired": "Срок действия истёк в {year}",

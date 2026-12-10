@@ -55,8 +55,6 @@ export interface Certification {
 export interface Language {
   name: 'Uzbek' | 'English' | 'Russian';
   level: 'native' | 'upperIntermediate' | 'basic';
-  /** The test result printed beside the level. */
-  exam?: { name: string; score: string; year: string };
 }
 
 export interface Profile {
@@ -217,7 +215,7 @@ const profileData: Profile = {
   ],
   languages: [
     { name: 'Uzbek', level: 'native' },
-    { name: 'English', level: 'upperIntermediate', exam: { name: 'IELTS', score: '6.5', year: '2022' } },
+    { name: 'English', level: 'upperIntermediate' },
     { name: 'Russian', level: 'basic' },
   ],
 };

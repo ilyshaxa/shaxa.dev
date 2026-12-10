@@ -100,12 +100,7 @@ export default function AboutPage() {
             <GroupedListItem
               key={language.name}
               title={tProfile(`languages.${language.name}`)}
-              trailing={[
-                t(`languages.level.${language.level}`),
-                language.exam && `${language.exam.name} ${language.exam.score} (${language.exam.year})`,
-              ]
-                .filter(Boolean)
-                .join(' · ')}
+              trailing={t(`languages.level.${language.level}`)}
             />
           ))}
         </GroupedList>
