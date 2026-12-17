@@ -181,6 +181,14 @@ const profileData: Profile = {
   ],
   certifications: [
     {
+      slug: 'kodekloud-kubernetes-for-the-absolute-beginners',
+      title: 'Kubernetes for the Absolute Beginners - Hands-on Tutorial',
+      issuer: 'KodeKloud',
+      issued: '2026-12-17',
+      url: 'https://learn.kodekloud.com/learn/certificate/197398b0-c8a0-4617-8bd9-5a68899fbbdb',
+      credentialId: '197398b0-c8a0-4617-8bd9-5a68899fbbdb',
+    },
+    {
       slug: 'kodekloud-learning-linux-basics',
       title: 'Learning Linux Basics Course & Labs',
       issuer: 'KodeKloud',
