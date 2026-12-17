@@ -57,8 +57,7 @@ export function renderHtml(c) {
   const skills = c.skills
     .map((s) => `<dt>${e(s.label)}</dt><dd>${s.items.map(e).join(', ')}</dd>`)
     .join('');
-  const certificates = c.certifications.items.map((x) => link(x.url, x.title)).join(' · ');
-  const allCertificates = `${k.site}/${c.lang}/about#certifications`;
+  const certificates = `${k.site}/${c.lang}/about#certifications`;
   const body = `
   <header class="top">
     <div class="id">
@@ -73,8 +72,7 @@ export function renderHtml(c) {
   <section><h2>${e(l.skills)}</h2><dl class="skills">${skills}</dl></section>
   <section class="certificates">
     <h2>${e(l.certifications)}</h2>
-    <p>${certificates} <span class="source">(${e(c.certifications.source)})</span></p>
-    <p class="all">${e(l.allCertificates)}: ${link(`https://${allCertificates}`, allCertificates)}</p>
+    <p>${e(l.certificatesLink)}: ${link(`https://${certificates}`, certificates)}</p>
   </section>
   <section class="pair">
     <div><h2>${e(l.education)}</h2>

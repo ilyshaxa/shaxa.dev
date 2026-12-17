@@ -108,7 +108,7 @@ Facts and copy are separate, and the CV and the site must agree.
 
 ### Adding a certification
 
-Add an entry to `profileData.certifications` in `data.ts` (title and issuer are proper names and stay untranslated; `url`, `expires` and `result` are optional; the page groups entries by `issuer`, and an issuer logo is optional: add a square image under `public/images/issuers/` and list it in `src/lib/certification-groups.ts`) and the same line to the `CERTIFICATIONS` block in `src/lib/chat-system-prompt.ts`. `npm test` fails if the two differ.
+Add an entry to `profileData.certifications` in `data.ts` (title and issuer are proper names and stay untranslated; `url`, `expires` and `result` are optional; the page groups entries by `issuer`, and an issuer logo is optional: add a square image under `public/images/issuers/` and list it in `src/lib/certification-groups.ts`) and the same line to the `CERTIFICATIONS` block in `src/lib/chat-system-prompt.ts`. `npm test` fails if the two differ. The CVs do not list certificates: they link to `/<locale>/about#certifications`, and the link's label (`labels.certificatesLink` in `cv/content/*.json`) names the issuers, so only a new issuer needs a CV change; `npm test` catches that too.
 
 ### Tests that guard the content
 

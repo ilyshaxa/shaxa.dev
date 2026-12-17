@@ -37,8 +37,6 @@ li::marker { color: #aeaeb2; }
 .skills { display: grid; grid-template-columns: 46mm 1fr; gap: 1mm 4mm; }
 .skills dt { font-weight: 600; }
 .skills dd { color: var(--ink); }
-.certificates .source { color: var(--secondary); white-space: nowrap; }
-.certificates .all { margin-top: 0.8mm; font-size: 8.6pt; color: var(--secondary); }
-.certificates .all a { color: var(--accent); }
+.certificates a { color: var(--accent); }
 .pair { display: grid; grid-template-columns: 1.5fr 1fr; gap: 8mm; }
 .pair p { line-height: 1.5; }
