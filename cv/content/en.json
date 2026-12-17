@@ -109,7 +109,8 @@
     {
       "label": "Containers",
       "items": [
-        "Docker"
+        "Docker",
+        "Kubernetes"
       ]
     },
     {

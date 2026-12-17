@@ -284,6 +284,9 @@ CloudFormation, ARM Templates, CDK, CircleCI, Azure DevOps, ArgoCD, Elasticsearc
 items Git, YAML, JSON. "Google Cloud" is shown as "GCP" (as on the CV). Tell me any you can stand behind and
 they go back, perhaps as a separate "Also worked with" row.
 
+**2026-12-17:** Kubernetes went back, at the owner's word, into the Containers row of the site stack and all three
+CVs. It is a skill only: no job or project lists it, and the "deepening Kubernetes and Terraform" lines stay.
+
 ## 10. Data model
 
 - `messages/*.json`, `data.projects.<slug>`: `title`, `summary` (one sentence), `outcome` (optional),

@@ -10,7 +10,7 @@ const messages = Object.fromEntries(
 
 // Skills the site used to list that no CV line, job entry or project shows (spec section 9.3).
 const CUT_SKILLS = [
-  'Azure', 'Alibaba Cloud', 'DigitalOcean', 'Kubernetes', 'Podman', 'Containerd', 'Helm', 'Terraform', 'Ansible', 'Pulumi',
+  'Azure', 'Alibaba Cloud', 'DigitalOcean', 'Podman', 'Containerd', 'Helm', 'Terraform', 'Ansible', 'Pulumi',
   'CloudFormation', 'ARM Templates', 'CDK', 'CircleCI', 'Azure DevOps', 'ArgoCD', 'Elasticsearch', 'DynamoDB', 'YAML', 'JSON',
 ];
 

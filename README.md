@@ -112,7 +112,7 @@ Add an entry to `profileData.certifications` in `data.ts` (title and issuer are 
 
 ### Tests that guard the content
 
-`npm test` fails when the message files have different keys, placeholders or numbers; when a skill the CV does not support (Kubernetes, Terraform, Azure, ...) reappears in the stack or the chatbot prompt; when the prompt's skills, technologies, figures, languages or certificates differ from the site; or when any text claims an AWS certification. Adding copy therefore means adding it to all three languages.
+`npm test` fails when the message files have different keys, placeholders or numbers; when a skill the CV does not support (Terraform, Azure, Helm, ...) reappears in the stack or the chatbot prompt; when the prompt's skills, technologies, figures, languages or certificates differ from the site; or when any text claims an AWS certification. Adding copy therefore means adding it to all three languages.
 
 ## Internationalisation
 

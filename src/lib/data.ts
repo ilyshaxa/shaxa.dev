@@ -119,7 +119,7 @@ const profileData: Profile = {
   instagram: 'https://instagram.com/ilyshaxa',
   stack: {
     cloud: ['AWS', 'GCP'],
-    containers: ['Docker'],
+    containers: ['Docker', 'Kubernetes'],
     cicd: ['Git', 'Jenkins', 'GitLab CI', 'GitHub Actions'],
     observability: ['Prometheus', 'Grafana', 'Loki', 'Alertmanager', 'ELK', 'Datadog', 'Sentry'],
     systems: ['Linux', 'Nginx', 'Tomcat', 'Vault', 'Networking', 'Load balancing', 'DNS'],

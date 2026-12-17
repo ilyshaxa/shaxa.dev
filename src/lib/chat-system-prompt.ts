@@ -25,14 +25,14 @@ CAREER BACKGROUND:
 
 SKILLS (only these; do not claim others):
 Cloud: AWS, GCP
-Containers: Docker
+Containers: Docker, Kubernetes
 CI/CD: Git, Jenkins, GitLab CI, GitHub Actions
 Observability: Prometheus, Grafana, Loki, Alertmanager, ELK, Datadog, Sentry
 Systems: Linux, Nginx, Tomcat, Vault, Networking, Load balancing, DNS
 Data: PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ, Solr
 Scripting: Python, Bash
 
-CURRENTLY LEARNING (say he is deepening these skills; not used at work; never present as experience or a skill): Kubernetes, Terraform
+CURRENTLY LEARNING (say he is deepening these skills; not used at work or in any project, so never present either as work experience; Kubernetes is in SKILLS, Terraform is not a skill yet): Kubernetes, Terraform
 
 EXPERIENCE:
 - DevOps Engineer at KPI (May 2023 - October 2026)(Full-time, ended):

@@ -50,6 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       "AWS",
       "GCP",
       "Docker",
+      "Kubernetes",
       "Jenkins",
       "GitLab CI",
       "Prometheus",

@@ -18,7 +18,7 @@ const ROW_LABELS = {
 
 // Skills the site dropped in v2 (the list in data.test.ts, minus YAML and JSON).
 const CUT_SKILLS = [
-  'Azure', 'Alibaba Cloud', 'DigitalOcean', 'Kubernetes', 'Podman', 'Containerd', 'Helm', 'Terraform', 'Ansible', 'Pulumi',
+  'Azure', 'Alibaba Cloud', 'DigitalOcean', 'Podman', 'Containerd', 'Helm', 'Terraform', 'Ansible', 'Pulumi',
   'CloudFormation', 'ARM Templates', 'CDK', 'CircleCI', 'Azure DevOps', 'ArgoCD', 'Elasticsearch', 'DynamoDB',
 ];
 

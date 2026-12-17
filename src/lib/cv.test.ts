@@ -27,7 +27,7 @@ const site = Object.fromEntries(locales.map((l) => [l, read(`../../messages/${l}
 
 // The same list as CUT_SKILLS in data.test.ts.
 const CUT_SKILLS = [
-  'Azure', 'Alibaba Cloud', 'DigitalOcean', 'Kubernetes', 'Podman', 'Containerd', 'Helm', 'Terraform', 'Ansible', 'Pulumi',
+  'Azure', 'Alibaba Cloud', 'DigitalOcean', 'Podman', 'Containerd', 'Helm', 'Terraform', 'Ansible', 'Pulumi',
   'CloudFormation', 'ARM Templates', 'CDK', 'CircleCI', 'Azure DevOps', 'ArgoCD', 'Elasticsearch', 'DynamoDB', 'YAML', 'JSON',
 ];
 // Figures that sit in CV text but not in a site message as such (the ISUP protocol version).
@@ -160,14 +160,19 @@ test('the CV English line says B2+ with no exam result', () => {
   }
 });
 
-test('what is being learned is said on both the CV and the site, and listed as a skill on neither', () => {
+test('what is being learned is said on both the CV and the site; Kubernetes is also a skill on both, Terraform on neither', () => {
+  const stack = Object.values(getProfile().stack).flat();
+  assert.ok(stack.includes('Kubernetes'), 'the site stack does not list Kubernetes');
+  assert.ok(!stack.includes('Terraform'), 'the site stack lists Terraform');
   for (const l of locales) {
     const intro = Object.values(JSON.parse(site[l]).about.intro).join(' ');
     for (const tool of ['Kubernetes', 'Terraform']) {
       assert.ok(intro.includes(tool), `${l} intro: ${tool}`);
       assert.ok(cv[l].summary.includes(tool), `${l} CV summary: ${tool}`);
-      assert.ok(!cv[l].skills.some((row) => row.items.includes(tool)), `${l} lists ${tool} as a skill`);
     }
+    const listed = (tool: string) => cv[l].skills.some((row) => row.items.includes(tool));
+    assert.ok(listed('Kubernetes'), `${l} CV does not list Kubernetes as a skill`);
+    assert.ok(!listed('Terraform'), `${l} lists Terraform as a skill`);
   }
 });
 
